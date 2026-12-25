@@ -70,7 +70,7 @@ namespace Tini
 
         public Capture()
         {
-            var t = new Thread(Run) { IsBackground = true, Name = "Ses", Priority = ThreadPriority.AboveNormal };
+            var t = new Thread(Run) { IsBackground = true, Name = "Audio", Priority = ThreadPriority.AboveNormal };
             t.SetApartmentState(ApartmentState.MTA);
             t.Start();
         }
