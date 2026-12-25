@@ -1,0 +1,16 @@
+Language: CSharp
+BasedOnStyle: Microsoft
+ColumnLimit: 160
+IndentWidth: 4
+AllowShortBlocksOnASingleLine: Empty
+AllowShortFunctionsOnASingleLine: Empty
+AllowShortIfStatementsOnASingleLine: WithoutElse
+AllowShortLoopsOnASingleLine: true
+AllowShortCaseLabelsOnASingleLine: false
+AllowShortLambdasOnASingleLine: All
+ReflowComments: false
+MaxEmptyLinesToKeep: 1
+NamespaceIndentation: All
+AlignAfterOpenBracket: DontAlign
+ContinuationIndentWidth: 4
+LambdaBodyIndentation: OuterScope

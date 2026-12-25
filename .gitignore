@@ -1,0 +1,6 @@
+build/
+dist/
+*.log
+settings.ini
+.vs/
+.vscode/
